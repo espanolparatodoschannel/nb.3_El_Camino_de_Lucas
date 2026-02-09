@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "titulo_historia": "语言分析",
+    "autor": "Usuario",
+    "fecha": "2026-02-09"
+  },
+  "titulo": "语言分析",
+  "conectores_logicos": [
+    {
+      "termino": "但是",
+      "explicacion": "表示转折的连接词，引出与前面相反的意思。",
+      "ejemplo": "他是个很努力的年轻人，但是有个问题：他不会做饭。"
+    },
+    {
+      "termino": "有一天",
+      "explicacion": "时间连接词，标志一个叙事序列的开始。",
+      "ejemplo": "有一天，卢卡斯看到一张他祖母的照片。"
+    },
+    {
+      "termino": "然而",
+      "explicacion": "表示转折的连接词，引出与预期相反的观点或异议。",
+      "ejemplo": "然而，卢卡斯想起了父亲的话。"
+    },
+    {
+      "termino": "最后",
+      "explicacion": "表示结论的连接词，标志一系列事件中的最后一件。",
+      "ejemplo": "最后，星期天到了。"
+    },
+    {
+      "termino": "还",
+      "explicacion": "表示补充的连接词，添加额外的信息。",
+      "ejemplo": "他还学会了安排自己的时间。"
+    },
+    {
+      "termino": "现在",
+      "explicacion": "时间连接词，表示当前情况发生了变化。",
+      "ejemplo": "现在，做饭不再是件难事，而是一段平静的时光。"
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "决定",
+      "explicacion": "表示经过考虑后做出决定的动词。",
+      "ejemplo": "卢卡斯决定是时候改变了。"
+    },
+    {
+      "termino": "学会",
+      "explicacion": "表示获得知识或技能的动词。",
+      "ejemplo": "他学会了使用不同的香料，比如胡椒和牛至。"
+    },
+    {
+      "termino": "练习",
+      "explicacion": "表示为了进步而重复进行某项活动的动词。",
+      "ejemplo": "连续三周，卢卡斯每天晚上都练习。"
+    },
+    {
+      "termino": "明白",
+      "explicacion": "表示深刻理解某事的动词。",
+      "ejemplo": "卢卡斯明白，自我提升不是赢得一场比赛。"
+    },
+    {
+      "termino": "实现",
+      "explicacion": "表示通过努力达成目标或目的的动词。",
+      "ejemplo": "他知道，只要努力和耐心，就能实现任何目标。"
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "努力的",
+      "explicacion": "形容一个人在工作中非常勤奋。",
+      "ejemplo": "他是个很努力的年轻人。"
+    },
+    {
+      "termino": "紧张的",
+      "explicacion": "形容一种不安或焦虑的状态。",
+      "ejemplo": "在厨房里，卢卡斯感到紧张。"
+    },
+    {
+      "termino": "难过的",
+      "explicacion": "形容悲伤或沮丧的感觉。",
+      "ejemplo": "卢卡斯很难过。"
+    },
+    {
+      "termino": "美味的",
+      "explicacion": "形容味道非常可口。",
+      "ejemplo": "她以前做的意大利面很美味。"
+    },
+    {
+      "termino": "健康的",
+      "explicacion": "形容对健康有益的事物。",
+      "ejemplo": "他想学习做健康又美味的食物。"
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "超市",
+      "explicacion": "出售食品和其他商品的地方。",
+      "ejemplo": "卢卡斯去了超市。"
+    },
+    {
+      "termino": "厨房",
+      "explicacion": "家里用来准备食物的地方，或指烹饪这门技艺。",
+      "ejemplo": "在厨房里，卢卡斯感到紧张。"
+    },
+    {
+      "termino": "食谱",
+      "explicacion": "详细说明如何制作一道菜的指南。",
+      "ejemplo": "他打开一本食谱开始看。"
+    },
+    {
+      "termino": "香料",
+      "explicacion": "用于给食物调味的植物性物质。",
+      "ejemplo": "他学会了使用不同的香料，比如胡椒和牛至。"
+    },
+    {
+      "termino": "目标",
+      "explicacion": "一个人打算达成的目的或终点。",
+      "ejemplo": "他能实现任何目标。"
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "不放弃",
+      "explicacion": "表示尽管有困难也坚持不放弃。",
+      "ejemplo": "但卢卡斯没有放弃。"
+    },
+    {
+      "termino": "熟能生巧",
+      "explicacion": "强调重复和练习是成功的关键。",
+      "ejemplo": "熟能生巧。"
+    },
+    {
+      "termino": "比昨天更好",
+      "explicacion": "提倡持续改进和个人进步的短语。",
+      "ejemplo": "自我提升就是尝试新事物，并且比昨天更好。"
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "讲述个人故事",
+      "explicacion": "按顺序叙述一个人物的生活事件，使用时间连接词和过去时态的动词。",
+      "ejemplo": "这个故事讲述了卢卡斯如何学习做饭，从他最初的决定到他最后的成功。"
+    },
+    {
+      "termino": "表达情感和感受",
+      "explicacion": "描述内心的情绪状态，如紧张、悲伤、快乐或自豪。",
+      "ejemplo": "卢卡斯先是感到紧张，然后难过，最后当父母称赞他的食物时感到自豪。"
+    },
+    {
+      "termino": "给出建议或道德教诲",
+      "explicacion": "通过对话或反思传达人生经验或原则。",
+      "ejemplo": "‘没有人第一天就是专家。熟能生巧’这句话可以作为学习的建议。"
+    }
+  ],
+  "palabras_clave": [
+    "卢卡斯",
+    "做饭",
+    "食物",
+    "学习",
+    "练习",
+    "超市",
+    "食谱",
+    "错误",
+    "耐心",
+    "努力",
+    "目标",
+    "意大利面",
+    "酱汁",
+    "父母",
+    "晚餐",
+    "美味的",
+    "改变",
+    "健康的",
+    "美味的",
+    "实现"
+  ],
+  "narrativa": "El Camino de Lucas\nLucas vive en un departamento pequeño en la ciudad. Él es un joven muy trabajador, pero tiene un problema: no sabe cocinar. Todos los días, Lucas compra comida rápida o come pan con queso. Un día, Lucas mira una fotografía de su abuela. Ella cocinaba una pasta deliciosa. Lucas decide que es momento de cambiar. Él quiere aprender a cocinar comida saludable y rica.\nEl lunes por la mañana, Lucas va al supermercado. Él compra tomates frescos, cebollas, ajo, pasta y un poco de carne. En la cocina, Lucas se siente nervioso. Abre un libro de recetas y empieza a leer. Primero, corta los tomates. Pero Lucas corta los tomates muy grandes. Después, pone el agua en la estufa. El agua está muy caliente y Lucas tiene un poco de miedo.\nCuando la comida está lista, el resultado no es bueno. La pasta está muy suave y la salsa no tiene sal. Lucas está triste. Él piensa: 'Esto es muy difícil. No soy un buen cocinero'. Sin embargo, Lucas recuerda las palabras de su padre: 'Nadie es experto el primer día. La práctica es la clave'.\nEl martes, Lucas intenta cocinar otra vez. Esta vez, él corta los vegetales con mucho cuidado. Usa un reloj para medir el tiempo del agua. Cuando prueba la comida, el sabor es un poco mejor. Él sonríe. No es perfecto, pero es un avance.\nDurante tres semanas, Lucas practica todas las noches. A veces la comida se quema un poco. A veces la cocina está muy sucia. Pero Lucas no se rinde. Él aprende a usar diferentes especias como la pimienta y el orégano. También aprende a organizar su tiempo. Ahora, cocinar no es un trabajo difícil, es un momento de paz.\nFinalmente, llega el domingo. Lucas invita a sus padres a cenar. Él prepara su mejor receta de pasta con salsa roja. Sus padres llegan a las siete de la tarde. La mesa está muy bonita con platos blancos y vasos de cristal. Lucas sirve la comida con mucho orgullo. Su madre prueba la pasta y dice: '¡Lucas, esto es increíble! El sabor es delicioso'. Su padre está muy feliz y pide más.\nLucas comprende que la superación personal no es ganar una competencia. La superación es intentar algo nuevo y ser mejor que ayer. Ahora, Lucas tiene una nueva pasión. Él sabe que con esfuerzo y mucha paciencia, puede lograr cualquier meta. Mañana, Lucas quiere aprender a preparar un pastel de chocolate. Él ya no tiene miedo de cometer errores."
+}

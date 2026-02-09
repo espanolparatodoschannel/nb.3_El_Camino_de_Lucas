@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "titulo_historia": "Análisis Lingüístico",
+    "autor": "Usuario",
+    "fecha": "2026-02-09"
+  },
+  "titulo": "Análisis Lingüístico",
+  "conectores_logicos": [
+    {
+      "termino": "Pero",
+      "explicacion": "Conector de contraste que introduce una idea opuesta a la anterior.",
+      "ejemplo": "Él es un joven muy trabajador, pero tiene un problema: no sabe cocinar."
+    },
+    {
+      "termino": "Un día",
+      "explicacion": "Conector temporal que marca el inicio de una secuencia narrativa.",
+      "ejemplo": "Un día, Lucas mira una fotografía de su abuela."
+    },
+    {
+      "termino": "Sin embargo",
+      "explicacion": "Conector de contraste que introduce una objeción o idea contraria a lo esperado.",
+      "ejemplo": "Sin embargo, Lucas recuerda las palabras de su padre."
+    },
+    {
+      "termino": "Finalmente",
+      "explicacion": "Conector de conclusión que señala el último evento de una serie.",
+      "ejemplo": "Finalmente, llega el domingo."
+    },
+    {
+      "termino": "También",
+      "explicacion": "Conector de adición que agrega información complementaria.",
+      "ejemplo": "También aprende a organizar su tiempo."
+    },
+    {
+      "termino": "Ahora",
+      "explicacion": "Conector temporal que indica un cambio de situación en el presente.",
+      "ejemplo": "Ahora, cocinar no es un trabajo difícil, es un momento de paz."
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "decide",
+      "explicacion": "Verbo que expresa tomar una determinación después de considerar algo.",
+      "ejemplo": "Lucas decide que es momento de cambiar."
+    },
+    {
+      "termino": "aprende",
+      "explicacion": "Verbo que indica la adquisición de conocimientos o habilidades.",
+      "ejemplo": "Él aprende a usar diferentes especias como la pimienta y el orégano."
+    },
+    {
+      "termino": "practica",
+      "explicacion": "Verbo que denota la acción de repetir una actividad para mejorar.",
+      "ejemplo": "Durante tres semanas, Lucas practica todas las noches."
+    },
+    {
+      "termino": "comprende",
+      "explicacion": "Verbo que expresa entender algo de manera profunda.",
+      "ejemplo": "Lucas comprende que la superación personal no es ganar una competencia."
+    },
+    {
+      "termino": "lograr",
+      "explicacion": "Verbo que significa conseguir un objetivo o meta con esfuerzo.",
+      "ejemplo": "Él sabe que con esfuerzo y mucha paciencia, puede lograr cualquier meta."
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "trabajador",
+      "explicacion": "Adjetivo que describe a una persona que se esfuerza mucho en sus tareas.",
+      "ejemplo": "Él es un joven muy trabajador."
+    },
+    {
+      "termino": "nervioso",
+      "explicacion": "Adjetivo que expresa un estado de inquietud o ansiedad.",
+      "ejemplo": "En la cocina, Lucas se siente nervioso."
+    },
+    {
+      "termino": "triste",
+      "explicacion": "Adjetivo que denota sentimiento de pena o desánimo.",
+      "ejemplo": "Lucas está triste."
+    },
+    {
+      "termino": "delicioso",
+      "explicacion": "Adjetivo que describe algo con un sabor muy agradable.",
+      "ejemplo": "Ella cocinaba una pasta deliciosa."
+    },
+    {
+      "termino": "saludable",
+      "explicacion": "Adjetivo que se refiere a algo beneficioso para la salud.",
+      "ejemplo": "Él quiere aprender a cocinar comida saludable y rica."
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "supermercado",
+      "explicacion": "Lugar donde se venden productos de alimentación y otros artículos.",
+      "ejemplo": "Lucas va al supermercado."
+    },
+    {
+      "termino": "cocina",
+      "explicacion": "Lugar de la casa destinado a preparar alimentos, o el arte de cocinar.",
+      "ejemplo": "En la cocina, Lucas se siente nervioso."
+    },
+    {
+      "termino": "receta",
+      "explicacion": "Instrucciones detalladas para preparar un plato de comida.",
+      "ejemplo": "Abre un libro de recetas y empieza a leer."
+    },
+    {
+      "termino": "especias",
+      "explicacion": "Sustancias de origen vegetal usadas para sazonar la comida.",
+      "ejemplo": "Él aprende a usar diferentes especias como la pimienta y el orégano."
+    },
+    {
+      "termino": "meta",
+      "explicacion": "Objetivo o fin que una persona se propone alcanzar.",
+      "ejemplo": "Puede lograr cualquier meta."
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "no se rinde",
+      "explicacion": "Expresión que significa persistir y no abandonar a pesar de las dificultades.",
+      "ejemplo": "Pero Lucas no se rinde."
+    },
+    {
+      "termino": "la práctica es la clave",
+      "explicacion": "Frase que enfatiza que la repetición y el entrenamiento son esenciales para el éxito.",
+      "ejemplo": "La práctica es la clave."
+    },
+    {
+      "termino": "ser mejor que ayer",
+      "explicacion": "Expresión que promueve la mejora continua y el progreso personal.",
+      "ejemplo": "La superación es intentar algo nuevo y ser mejor que ayer."
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "Narrar una historia personal",
+      "explicacion": "Relatar eventos secuenciales de la vida de un personaje, usando conectores temporales y verbos en pasado.",
+      "ejemplo": "La historia cuenta cómo Lucas aprende a cocinar, desde su decisión inicial hasta su éxito final."
+    },
+    {
+      "termino": "Expresar emociones y sentimientos",
+      "explicacion": "Describir estados anímicos internos como nervios, tristeza, felicidad u orgullo.",
+      "ejemplo": "Lucas se siente nervioso, luego triste, y finalmente orgulloso cuando sus padres elogian su comida."
+    },
+    {
+      "termino": "Dar consejos o enseñanzas morales",
+      "explicacion": "Transmitir una lección de vida o un principio a través de diálogos o reflexiones.",
+      "ejemplo": "La frase 'Nadie es experto el primer día. La práctica es la clave' sirve como consejo para el aprendizaje."
+    }
+  ],
+  "palabras_clave": [
+    "Lucas",
+    "cocinar",
+    "comida",
+    "aprender",
+    "práctica",
+    "supermercado",
+    "receta",
+    "errores",
+    "paciencia",
+    "esfuerzo",
+    "meta",
+    "pasta",
+    "salsa",
+    "padres",
+    "cena",
+    "delicioso",
+    "cambiar",
+    "saludable",
+    "rica",
+    "lograr"
+  ],
+  "narrativa": "El Camino de Lucas\nLucas vive en un departamento pequeño en la ciudad. Él es un joven muy trabajador, pero tiene un problema: no sabe cocinar. Todos los días, Lucas compra comida rápida o come pan con queso. Un día, Lucas mira una fotografía de su abuela. Ella cocinaba una pasta deliciosa. Lucas decide que es momento de cambiar. Él quiere aprender a cocinar comida saludable y rica.\nEl lunes por la mañana, Lucas va al supermercado. Él compra tomates frescos, cebollas, ajo, pasta y un poco de carne. En la cocina, Lucas se siente nervioso. Abre un libro de recetas y empieza a leer. Primero, corta los tomates. Pero Lucas corta los tomates muy grandes. Después, pone el agua en la estufa. El agua está muy caliente y Lucas tiene un poco de miedo.\nCuando la comida está lista, el resultado no es bueno. La pasta está muy suave y la salsa no tiene sal. Lucas está triste. Él piensa: 'Esto es muy difícil. No soy un buen cocinero'. Sin embargo, Lucas recuerda las palabras de su padre: 'Nadie es experto el primer día. La práctica es la clave'.\nEl martes, Lucas intenta cocinar otra vez. Esta vez, él corta los vegetales con mucho cuidado. Usa un reloj para medir el tiempo del agua. Cuando prueba la comida, el sabor es un poco mejor. Él sonríe. No es perfecto, pero es un avance.\nDurante tres semanas, Lucas practica todas las noches. A veces la comida se quema un poco. A veces la cocina está muy sucia. Pero Lucas no se rinde. Él aprende a usar diferentes especias como la pimienta y el orégano. También aprende a organizar su tiempo. Ahora, cocinar no es un trabajo difícil, es un momento de paz.\nFinalmente, llega el domingo. Lucas invita a sus padres a cenar. Él prepara su mejor receta de pasta con salsa roja. Sus padres llegan a las siete de la tarde. La mesa está muy bonita con platos blancos y vasos de cristal. Lucas sirve la comida con mucho orgullo. Su madre prueba la pasta y dice: '¡Lucas, esto es increíble! El sabor es delicioso'. Su padre está muy feliz y pide más.\nLucas comprende que la superación personal no es ganar una competencia. La superación es intentar algo nuevo y ser mejor que ayer. Ahora, Lucas tiene una nueva pasión. Él sabe que con esfuerzo y mucha paciencia, puede lograr cualquier meta. Mañana, Lucas quiere aprender a preparar un pastel de chocolate. Él ya no tiene miedo de cometer errores."
+}

@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "titulo_historia": "Análisis Lingüístico",
+    "autor": "Usuario",
+    "fecha": "2026-02-09"
+  },
+  "titulo": "Análisis Lingüístico",
+  "conectores_logicos": [
+    {
+      "termino": "लेकिन",
+      "explicacion": "विरोधाभास दिखाने वाला कनेक्टर जो पिछली बात के उलट एक नई बात शुरू करता है।",
+      "ejemplo": "वह बहुत मेहनती लड़का है, लेकिन उसकी एक समस्या है: उसे खाना बनाना नहीं आता।"
+    },
+    {
+      "termino": "एक दिन",
+      "explicacion": "समय बताने वाला कनेक्टर जो कहानी में एक नई घटना की शुरुआत दिखाता है।",
+      "ejemplo": "एक दिन, लुकास अपनी दादी की एक तस्वीर देखता है।"
+    },
+    {
+      "termino": "हालाँकि",
+      "explicacion": "विरोधाभास दिखाने वाला कनेक्टर जो उम्मीद के उलट एक बात या आपत्ति पेश करता है।",
+      "ejemplo": "हालाँकि, लुकास को अपने पिता की बात याद आती है।"
+    },
+    {
+      "termino": "आखिरकार",
+      "explicacion": "निष्कर्ष का कनेक्टर जो घटनाओं की श्रृंखला के आखिरी हिस्से को दर्शाता है।",
+      "ejemplo": "आखिरकार, रविवार आ गया।"
+    },
+    {
+      "termino": "इसके अलावा",
+      "explicacion": "जोड़ने वाला कनेक्टर जो अतिरिक्त जानकारी देता है।",
+      "ejemplo": "इसके अलावा वह अपने समय का प्रबंधन करना सीखता है।"
+    },
+    {
+      "termino": "अब",
+      "explicacion": "समय बताने वाला कनेक्टर जो वर्तमान में स्थिति के बदलाव को दर्शाता है।",
+      "ejemplo": "अब, खाना बनाना कोई मुश्किल काम नहीं है, बल्कि शांति का पल है।"
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "फैसला करता है",
+      "explicacion": "कुछ सोच-विचार करने के बाद कोई निर्णय लेने वाला क्रिया।",
+      "ejemplo": "लुकास फैसला करता है कि अब बदलाव का समय आ गया है।"
+    },
+    {
+      "termino": "सीखता है",
+      "explicacion": "ज्ञान या कौशल हासिल करने वाला क्रिया।",
+      "ejemplo": "वह काली मिर्च और ऑरिगैनो जैसे अलग-अलग मसालों का इस्तेमाल करना सीखता है।"
+    },
+    {
+      "termino": "अभ्यास करता है",
+      "explicacion": "किसी काम को बेहतर बनाने के लिए बार-बार दोहराने वाला क्रिया।",
+      "ejemplo": "तीन हफ्तों तक, लुकास हर रात अभ्यास करता है।"
+    },
+    {
+      "termino": "समझता है",
+      "explicacion": "किसी बात को गहराई से समझने वाला क्रिया।",
+      "ejemplo": "लुकास समझता है कि व्यक्तिगत सुधार किसी प्रतियोगिता को जीतना नहीं है।"
+    },
+    {
+      "termino": "हासिल करना",
+      "explicacion": "मेहनत से किसी लक्ष्य या उद्देश्य को पूरा करने वाला क्रिया।",
+      "ejemplo": "वह जानता है कि मेहनत और बहुत धैर्य से, वह कोई भी लक्ष्य हासिल कर सकता है।"
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "मेहनती",
+      "explicacion": "वह विशेषण जो किसी व्यक्ति का अपने काम में बहुत मेहनत करने वाला होना बताता है।",
+      "ejemplo": "वह बहुत मेहनती लड़का है।"
+    },
+    {
+      "termino": "घबराया हुआ",
+      "explicacion": "वह विशेषण जो बेचैनी या चिंता की भावना व्यक्त करता है।",
+      "ejemplo": "रसोई में, लुकास घबराया हुआ महसूस करता है।"
+    },
+    {
+      "termino": "उदास",
+      "explicacion": "वह विशेषण जो दुख या निराशा की भावना दर्शाता है।",
+      "ejemplo": "लुकास उदास है।"
+    },
+    {
+      "termino": "स्वादिष्ट",
+      "explicacion": "वह विशेषण जो किसी चीज़ के बहुत अच्छे स्वाद का वर्णन करता है।",
+      "ejemplo": "वह एक स्वादिष्ट पास्ता बनाती थी।"
+    },
+    {
+      "termino": "स्वास्थ्यवर्धक",
+      "explicacion": "वह विशेषण जो सेहत के लिए फायदेमंद चीज़ के बारे में बताता है।",
+      "ejemplo": "वह स्वास्थ्यवर्धक और स्वादिष्ट खाना बनाना सीखना चाहता है।"
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "सुपरमार्केट",
+      "explicacion": "वह स्थान जहाँ खाने-पीने का सामान और दूसरी चीज़ें बेची जाती हैं।",
+      "ejemplo": "लुकास सुपरमार्केट जाता है।"
+    },
+    {
+      "termino": "रसोई",
+      "explicacion": "घर का वह हिस्सा जहाँ खाना बनाया जाता है, या फिर खाना बनाने की कला।",
+      "ejemplo": "रसोई में, लुकास घबराया हुआ महसूस करता है।"
+    },
+    {
+      "termino": "रेसिपी",
+      "explicacion": "खाने की कोई डिश बनाने के लिए विस्तृत निर्देश।",
+      "ejemplo": "वह रेसिपी की एक किताब खोलता है और पढ़ना शुरू करता है।"
+    },
+    {
+      "termino": "मसाले",
+      "explicacion": "पौधों से मिलने वाले पदार्थ जो खाने का स्वाद बढ़ाने के लिए इस्तेमाल होते हैं।",
+      "ejemplo": "वह काली मिर्च और ऑरिगैनो जैसे अलग-अलग मसालों का इस्तेमाल करना सीखता है।"
+    },
+    {
+      "termino": "लक्ष्य",
+      "explicacion": "वह उद्देश्य या मकसद जिसे पूरा करने का कोई व्यक्ति संकल्प लेता है।",
+      "ejemplo": "वह कोई भी लक्ष्य हासिल कर सकता है।"
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "हार नहीं मानता",
+      "explicacion": "वह अभिव्यक्ति जिसका मतलब है मुश्किलों के बावजूद लगे रहना और छोड़ना नहीं।",
+      "ejemplo": "लेकिन लुकास हार नहीं मानता।"
+    },
+    {
+      "termino": "अभ्यास ही सफलता की कुंजी है",
+      "explicacion": "वह वाक्यांश जो ज़ोर देकर कहता है कि सफलता के लिए दोहराव और प्रशिक्षण ज़रूरी हैं।",
+      "ejemplo": "अभ्यास ही सफलता की कुंजी है।"
+    },
+    {
+      "termino": "कल से बेहतर बनना",
+      "explicacion": "वह अभिव्यक्ति जो लगातार सुधार और व्यक्तिगत प्रगति को बढ़ावा देती है।",
+      "ejemplo": "सुधार का मतलब है कुछ नया करने की कोशिश करना और कल से बेहतर बनना।"
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "व्यक्तिगत कहानी सुनाना",
+      "explicacion": "किसी पात्र के जीवन की घटनाओं को क्रम से बताना, जिसमें समय के कनेक्टर और भूतकाल की क्रियाओं का इस्तेमाल हो।",
+      "ejemplo": "कहानी बताती है कि कैसे लुकास खाना बनाना सीखता है, अपने शुरुआती फैसले से लेकर आखिरी सफलता तक।"
+    },
+    {
+      "termino": "भावनाएँ और एहसास व्यक्त करना",
+      "explicacion": "घबराहट, उदासी, खुशी या गर्व जैसी आंतरिक मनोदशाओं का वर्णन करना।",
+      "ejemplo": "लुकास पहले घबराया हुआ, फिर उदास, और आखिर में गर्व महसूस करता है जब उसके माता-पिता उसके खाने की तारीफ करते हैं।"
+    },
+    {
+      "termino": "सलाह देना या नैतिक शिक्षा देना",
+      "explicacion": "बातचीत या सोच के ज़रिए जीवन का कोई सबक या सिद्धांत बताना।",
+      "ejemplo": "'पहले दिन कोई भी एक्सपर्ट नहीं होता। अभ्यास ही सफलता की कुंजी है' यह वाक्य सीखने के लिए एक सलाह के तौर पर काम करता है।"
+    }
+  ],
+  "palabras_clave": [
+    "लुकास",
+    "खाना बनाना",
+    "खाना",
+    "सीखना",
+    "अभ्यास",
+    "सुपरमार्केट",
+    "रेसिपी",
+    "गलतियाँ",
+    "धैर्य",
+    "मेहनत",
+    "लक्ष्य",
+    "पास्ता",
+    "सॉस",
+    "माता-पिता",
+    "रात का खाना",
+    "स्वादिष्ट",
+    "बदलना",
+    "स्वास्थ्यवर्धक",
+    "स्वादिष्ट",
+    "हासिल करना"
+  ],
+  "narrativa": "El Camino de Lucas\nLucas vive en un departamento pequeño en la ciudad. Él es un joven muy trabajador, pero tiene un problema: no sabe cocinar. Todos los días, Lucas compra comida rápida o come pan con queso. Un día, Lucas mira una fotografía de su abuela. Ella cocinaba una pasta deliciosa. Lucas decide que es momento de cambiar. Él quiere aprender a cocinar comida saludable y rica.\nEl lunes por la mañana, Lucas va al supermercado. Él compra tomates frescos, cebollas, ajo, pasta y un poco de carne. En la cocina, Lucas se siente nervioso. Abre un libro de recetas y empieza a leer. Primero, corta los tomates. Pero Lucas corta los tomates muy grandes. Después, pone el agua en la estufa. El agua está muy caliente y Lucas tiene un poco de miedo.\nCuando la comida está lista, el resultado no es bueno. La pasta está muy suave y la salsa no tiene sal. Lucas está triste. Él piensa: 'Esto es muy difícil. No soy un buen cocinero'. Sin embargo, Lucas recuerda las palabras de su padre: 'Nadie es experto el primer día. La práctica es la clave'.\nEl martes, Lucas intenta cocinar otra vez. Esta vez, él corta los vegetales con mucho cuidado. Usa un reloj para medir el tiempo del agua. Cuando prueba la comida, el sabor es un poco mejor. Él sonríe. No es perfecto, pero es un avance.\nDurante tres semanas, Lucas practica todas las noches. A veces la comida se quema un poco. A veces la cocina está muy sucia. Pero Lucas no se rinde. Él aprende a usar diferentes especias como la pimienta y el orégano. También aprende a organizar su tiempo. Ahora, cocinar no es un trabajo difícil, es un momento de paz.\nFinalmente, llega el domingo. Lucas invita a sus padres a cenar. Él prepara su mejor receta de pasta con salsa roja. Sus padres llegan a las siete de la tarde. La mesa está muy bonita con platos blancos y vasos de cristal. Lucas sirve la comida con mucho orgullo. Su madre prueba la pasta y dice: '¡Lucas, esto es increíble! El sabor es delicioso'. Su padre está muy feliz y pide más.\nLucas comprende que la superación personal no es ganar una competencia. La superación es intentar algo nuevo y ser mejor que ayer. Ahora, Lucas tiene una nueva pasión. Él sabe que con esfuerzo y mucha paciencia, puede lograr cualquier meta. Mañana, Lucas quiere aprender a preparar un pastel de chocolate. Él ya no tiene miedo de cometer errores."
+}

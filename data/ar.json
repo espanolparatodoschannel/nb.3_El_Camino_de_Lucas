@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "titulo_historia": "تحليل لغوي",
+    "autor": "Usuario",
+    "fecha": "2026-02-09"
+  },
+  "titulo": "تحليل لغوي",
+  "conectores_logicos": [
+    {
+      "termino": "لكن",
+      "explicacion": "أداة ربط تعارضية تقدم فكرة معاكسة لما سبق.",
+      "ejemplo": "هو شاب مجتهد جدًا، لكن عنده مشكلة: ما بيعرفش يطبخ."
+    },
+    {
+      "termino": "في يوم من الأيام",
+      "explicacion": "أداة ربط زمنية تشير إلى بداية سرد أحداث.",
+      "ejemplo": "في يوم من الأيام، لوكاس شاف صورة جدته."
+    },
+    {
+      "termino": "مع ذلك",
+      "explicacion": "أداة ربط تعارضية تقدم اعتراضًا أو فكرة مخالفة للتوقعات.",
+      "ejemplo": "مع ذلك، لوكاس افتكر كلام أبوه."
+    },
+    {
+      "termino": "أخيرًا",
+      "explicacion": "أداة ربط استنتاجية تشير إلى الحدث الأخير في سلسلة.",
+      "ejemplo": "أخيرًا، جاية يوم الأحد."
+    },
+    {
+      "termino": "كمان",
+      "explicacion": "أداة ربط إضافية تضيف معلومات مكملة.",
+      "ejemplo": "كمان بيتعلم ينظم وقته."
+    },
+    {
+      "termino": "دلوقتي",
+      "explicacion": "أداة ربط زمنية تشير إلى تغيير في الوضع الحالي.",
+      "ejemplo": "دلوقتي، الطبخ مش شغل صعب، ده وقت راحة."
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "يقرر",
+      "explicacion": "فعل يعبر عن اتخاذ قرار بعد التفكير في شيء.",
+      "ejemplo": "لوكاس يقرر إنه وقت التغيير."
+    },
+    {
+      "termino": "يتعلم",
+      "explicacion": "فعل يدل على اكتساب المعرفة أو المهارات.",
+      "ejemplo": "بيتعلم يستخدم توابل مختلفة زى الفلفل والأوريجانو."
+    },
+    {
+      "termino": "يتدرب",
+      "explicacion": "فعل يدل على تكرار نشاط لتحسين الأداء.",
+      "ejemplo": "على مدار تلت أسابيع، لوكاس بيتدرب كل ليلة."
+    },
+    {
+      "termino": "يفهم",
+      "explicacion": "فعل يعبر عن فهم شيء بعمق.",
+      "ejemplo": "لوكاس بيفهم إن التطوير الشخصي مش كسب منافسة."
+    },
+    {
+      "termino": "يحقق",
+      "explicacion": "فعل يعني الوصول لهدف أو غاية بالجهد.",
+      "ejemplo": "هو عارف إنه بالجهد والصبر الكتير، يقدر يحقق أي هدف."
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "مجتهد",
+      "explicacion": "صفة تصف شخص يبذل جهد كبير في مهامه.",
+      "ejemplo": "هو شاب مجتهد جدًا."
+    },
+    {
+      "termino": "متوتر",
+      "explicacion": "صفة تعبر عن حالة من القلق أو الاضطراب.",
+      "ejemplo": "في المطبخ، لوكاس بيحس إنه متوتر."
+    },
+    {
+      "termino": "حزين",
+      "explicacion": "صفة تدل على شعور بالأسى أو الإحباط.",
+      "ejemplo": "لوكاس حزين."
+    },
+    {
+      "termino": "لذيذ",
+      "explicacion": "صفة تصف شيء بطعم سارٍ جدًا.",
+      "ejemplo": "كانت بتطبخ باستا لذيذة."
+    },
+    {
+      "termino": "صحي",
+      "explicacion": "صفة تشير إلى شيء مفيد للصحة.",
+      "ejemplo": "عايز يتعلم يطبخ أكل صحي ولذيذ."
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "سوبرماركت",
+      "explicacion": "مكان يباع فيه منتجات الطعام وأشياء تانية.",
+      "ejemplo": "لوكاس بيروح السوبرماركت."
+    },
+    {
+      "termino": "مطبخ",
+      "explicacion": "مكان في البيت مخصص لتحضير الأكل، أو فن الطبخ نفسه.",
+      "ejemplo": "في المطبخ، لوكاس بيحس إنه متوتر."
+    },
+    {
+      "termino": "وصفة",
+      "explicacion": "تعليمات مفصلة لتحضير طبق أكل.",
+      "ejemplo": "بيفتح كتاب وصفات ويبدأ يقرا."
+    },
+    {
+      "termino": "توابل",
+      "explicacion": "مواد من أصل نباتي بتتستخدم لتتبيل الأكل.",
+      "ejemplo": "بيتعلم يستخدم توابل مختلفة زى الفلفل والأوريجانو."
+    },
+    {
+      "termino": "هدف",
+      "explicacion": "غاية أو مقصد بيحدده الإنسان علشان يوصل له.",
+      "ejemplo": "يقدر يحقق أي هدف."
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "ما بيسلمش",
+      "explicacion": "تعبير يعني الاستمرار وعدم الاستسلام رغم الصعوبات.",
+      "ejemplo": "بس لوكاس ما بيسلمش."
+    },
+    {
+      "termino": "الممارسة هي المفتاح",
+      "explicacion": "جملة تؤكد إن التكرار والتدريب أساسيين للنجاح.",
+      "ejemplo": "الممارسة هي المفتاح."
+    },
+    {
+      "termino": "يكون أحسن من إمبارح",
+      "explicacion": "تعبير يشجع على التحسين المستمر والتقدم الشخصي.",
+      "ejemplo": "التطوير هو إنك تجرب حاجة جديدة وتكون أحسن من إمبارح."
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "سرد قصة شخصية",
+      "explicacion": "رواية أحداث متسلسلة من حياة شخصية، باستخدام أدوات الربط الزمنية والأفعال في الماضي.",
+      "ejemplo": "القصة بتحكي ازاي لوكاس بيتعلم يطبخ، من قرره الأولاني لحد نجاحه الأخير."
+    },
+    {
+      "termino": "التعبير عن المشاعر والعواطف",
+      "explicacion": "وصف حالات نفسية داخلية زى التوتر، الحزن، السعادة، أو الفخر.",
+      "ejemplo": "لوكاس بيحس إنه متوتر، بعدين حزين، وأخيرًا بيتفخر لما أبويه يمدحوا أكله."
+    },
+    {
+      "termino": "إعطاء نصائح أو حكم أخلاقية",
+      "explicacion": "نقل درس حياة أو مبدأ من خلال الحوار أو التأملات.",
+      "ejemplo": "جملة 'محدش بيكون خبير في أول يوم. الممارسة هي المفتاح' بتعمل كنصيحة للتعلم."
+    }
+  ],
+  "palabras_clave": [
+    "لوكاس",
+    "يطبخ",
+    "أكل",
+    "يتعلم",
+    "ممارسة",
+    "سوبرماركت",
+    "وصفة",
+    "أخطاء",
+    "صبر",
+    "جهد",
+    "هدف",
+    "باستا",
+    "صوص",
+    "أبويه",
+    "عشاء",
+    "لذيذ",
+    "يتغير",
+    "صحي",
+    "لذيذ",
+    "يحقق"
+  ],
+  "narrativa": "El Camino de Lucas\nLucas vive en un departamento pequeño en la ciudad. Él es un joven muy trabajador, pero tiene un problema: no sabe cocinar. Todos los días, Lucas compra comida rápida o come pan con queso. Un día, Lucas mira una fotografía de su abuela. Ella cocinaba una pasta deliciosa. Lucas decide que es momento de cambiar. Él quiere aprender a cocinar comida saludable y rica.\nEl lunes por la mañana, Lucas va al supermercado. Él compra tomates frescos, cebollas, ajo, pasta y un poco de carne. En la cocina, Lucas se siente nervioso. Abre un libro de recetas y empieza a leer. Primero, corta los tomates. Pero Lucas corta los tomates muy grandes. Después, pone el agua en la estufa. El agua está muy caliente y Lucas tiene un poco de miedo.\nCuando la comida está lista, el resultado no es bueno. La pasta está muy suave y la salsa no tiene sal. Lucas está triste. Él piensa: 'Esto es muy difícil. No soy un buen cocinero'. Sin embargo, Lucas recuerda las palabras de su padre: 'Nadie es experto el primer día. La práctica es la clave'.\nEl martes, Lucas intenta cocinar otra vez. Esta vez, él corta los vegetales con mucho cuidado. Usa un reloj para medir el tiempo del agua. Cuando prueba la comida, el sabor es un poco mejor. Él sonríe. No es perfecto, pero es un avance.\nDurante tres semanas, Lucas practica todas las noches. A veces la comida se quema un poco. A veces la cocina está muy sucia. Pero Lucas no se rinde. Él aprende a usar diferentes especias como la pimienta y el orégano. También aprende a organizar su tiempo. Ahora, cocinar no es un trabajo difícil, es un momento de paz.\nFinalmente, llega el domingo. Lucas invita a sus padres a cenar. Él prepara su mejor receta de pasta con salsa roja. Sus padres llegan a las siete de la tarde. La mesa está muy bonita con platos blancos y vasos de cristal. Lucas sirve la comida con mucho orgullo. Su madre prueba la pasta y dice: '¡Lucas, esto es increíble! El sabor es delicioso'. Su padre está muy feliz y pide más.\nLucas comprende que la superación personal no es ganar una competencia. La superación es intentar algo nuevo y ser mejor que ayer. Ahora, Lucas tiene una nueva pasión. Él sabe que con esfuerzo y mucha paciencia, puede lograr cualquier meta. Mañana, Lucas quiere aprender a preparar un pastel de chocolate. Él ya no tiene miedo de cometer errores."
+}

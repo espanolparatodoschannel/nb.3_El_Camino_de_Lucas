@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "titulo_historia": "Análisis Lingüístico",
+    "autor": "Usuario",
+    "fecha": "2026-02-09"
+  },
+  "titulo": "Análisis Lingüístico",
+  "conectores_logicos": [
+    {
+      "termino": "Aber",
+      "explicacion": "Bindewort des Gegensatzes, das einen gegensätzlichen Gedanken zur vorherigen Aussage einleitet.",
+      "ejemplo": "Er ist ein sehr fleißiger junger Mann, aber er hat ein Problem: Er kann nicht kochen."
+    },
+    {
+      "termino": "Eines Tages",
+      "explicacion": "Zeitliche Verbindung, die den Beginn einer Erzählsequenz markiert.",
+      "ejemplo": "Eines Tages schaut Lucas ein Foto seiner Großmutter an."
+    },
+    {
+      "termino": "Allerdings",
+      "explicacion": "Bindewort des Gegensatzes, das einen Einwand oder einen unerwarteten Gedanken einleitet.",
+      "ejemplo": "Allerdings erinnert sich Lucas an die Worte seines Vaters."
+    },
+    {
+      "termino": "Schließlich",
+      "explicacion": "Abschluss-Bindewort, das das letzte Ereignis in einer Reihe kennzeichnet.",
+      "ejemplo": "Schließlich kommt der Sonntag."
+    },
+    {
+      "termino": "Auch",
+      "explicacion": "Bindewort der Hinzufügung, das ergänzende Informationen angibt.",
+      "ejemplo": "Er lernt auch, seine Zeit einzuteilen."
+    },
+    {
+      "termino": "Jetzt",
+      "explicacion": "Zeitliche Verbindung, die eine veränderte Situation in der Gegenwart anzeigt.",
+      "ejemplo": "Jetzt ist Kochen keine schwere Arbeit mehr, es ist ein Moment der Ruhe."
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "beschließt",
+      "explicacion": "Verb, das ausdrückt, eine Entscheidung zu treffen, nachdem man etwas überlegt hat.",
+      "ejemplo": "Lucas beschließt, dass es Zeit für eine Veränderung ist."
+    },
+    {
+      "termino": "lernt",
+      "explicacion": "Verb, das den Erwerb von Wissen oder Fähigkeiten anzeigt.",
+      "ejemplo": "Er lernt, verschiedene Gewürze wie Pfeffer und Oregano zu benutzen."
+    },
+    {
+      "termino": "übt",
+      "explicacion": "Verb, das die Handlung bezeichnet, eine Tätigkeit zu wiederholen, um besser zu werden.",
+      "ejemplo": "Drei Wochen lang übt Lucas jeden Abend."
+    },
+    {
+      "termino": "versteht",
+      "explicacion": "Verb, das ausdrückt, etwas tiefgreifend zu begreifen.",
+      "ejemplo": "Lucas versteht, dass persönliche Weiterentwicklung nicht bedeutet, einen Wettbewerb zu gewinnen."
+    },
+    {
+      "termino": "erreichen",
+      "explicacion": "Verb, das bedeutet, ein Ziel oder eine Absicht durch Anstrengung zu verwirklichen.",
+      "ejemplo": "Er weiß, dass er mit Anstrengung und viel Geduld jedes Ziel erreichen kann."
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "fleißig",
+      "explicacion": "Adjektiv, das eine Person beschreibt, die sich bei ihren Aufgaben sehr anstrengt.",
+      "ejemplo": "Er ist ein sehr fleißiger junger Mann."
+    },
+    {
+      "termino": "nervös",
+      "explicacion": "Adjektiv, das einen Zustand der Unruhe oder Besorgnis ausdrückt.",
+      "ejemplo": "In der Küche fühlt sich Lucas nervös."
+    },
+    {
+      "termino": "traurig",
+      "explicacion": "Adjektiv, das ein Gefühl der Betrübnis oder Entmutigung bezeichnet.",
+      "ejemplo": "Lucas ist traurig."
+    },
+    {
+      "termino": "köstlich",
+      "explicacion": "Adjektiv, das etwas mit einem sehr angenehmen Geschmack beschreibt.",
+      "ejemplo": "Sie hat eine köstliche Pasta gekocht."
+    },
+    {
+      "termino": "gesund",
+      "explicacion": "Adjektiv, das sich auf etwas bezieht, das gut für die Gesundheit ist.",
+      "ejemplo": "Er will lernen, gesundes und leckeres Essen zu kochen."
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "Supermarkt",
+      "explicacion": "Ort, an dem Lebensmittel und andere Artikel verkauft werden.",
+      "ejemplo": "Lucas geht zum Supermarkt."
+    },
+    {
+      "termino": "Küche",
+      "explicacion": "Raum in einer Wohnung, der zum Zubereiten von Speisen dient, oder die Kunst des Kochens.",
+      "ejemplo": "In der Küche fühlt sich Lucas nervös."
+    },
+    {
+      "termino": "Rezept",
+      "explicacion": "Detaillierte Anleitung zur Zubereitung eines Gerichts.",
+      "ejemplo": "Er öffnet ein Kochbuch und fängt an zu lesen."
+    },
+    {
+      "termino": "Gewürze",
+      "explicacion": "Pflanzliche Stoffe, die zum Würzen von Speisen verwendet werden.",
+      "ejemplo": "Er lernt, verschiedene Gewürze wie Pfeffer und Oregano zu benutzen."
+    },
+    {
+      "termino": "Ziel",
+      "explicacion": "Absicht oder Vorhaben, das eine Person zu erreichen sucht.",
+      "ejemplo": "Er kann jedes Ziel erreichen."
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "gibt nicht auf",
+      "explicacion": "Redewendung, die bedeutet, trotz Schwierigkeiten durchzuhalten und nicht aufzugeben.",
+      "ejemplo": "Aber Lucas gibt nicht auf."
+    },
+    {
+      "termino": "Übung macht den Meister",
+      "explicacion": "Sprichwort, das betont, dass Wiederholung und Training für den Erfolg entscheidend sind.",
+      "ejemplo": "Übung macht den Meister."
+    },
+    {
+      "termino": "besser als gestern sein",
+      "explicacion": "Ausdruck, der kontinuierliche Verbesserung und persönlichen Fortschritt fördert.",
+      "ejemplo": "Weiterentwicklung bedeutet, etwas Neues zu versuchen und besser als gestern zu sein."
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "Eine persönliche Geschichte erzählen",
+      "explicacion": "Aufeinanderfolgende Ereignisse aus dem Leben einer Figur schildern, unter Verwendung zeitlicher Bindewörter und Verben in der Vergangenheit.",
+      "ejemplo": "Die Geschichte erzählt, wie Lucas kochen lernt, von seinem ersten Entschluss bis zu seinem Erfolg."
+    },
+    {
+      "termino": "Gefühle und Empfindungen ausdrücken",
+      "explicacion": "Innere Gemütszustände wie Nervosität, Traurigkeit, Glück oder Stolz beschreiben.",
+      "ejemplo": "Lucas fühlt sich nervös, dann traurig und schließlich stolz, als seine Eltern sein Essen loben."
+    },
+    {
+      "termino": "Ratschläge oder Lebensweisheiten geben",
+      "explicacion": "Eine Lebenslektion oder ein Prinzip durch Dialoge oder Reflexionen vermitteln.",
+      "ejemplo": "Der Satz 'Am ersten Tag ist noch niemand ein Experte. Übung macht den Meister' dient als Ratschlag fürs Lernen."
+    }
+  ],
+  "palabras_clave": [
+    "Lucas",
+    "kochen",
+    "Essen",
+    "lernen",
+    "Übung",
+    "Supermarkt",
+    "Rezept",
+    "Fehler",
+    "Geduld",
+    "Anstrengung",
+    "Ziel",
+    "Pasta",
+    "Soße",
+    "Eltern",
+    "Abendessen",
+    "köstlich",
+    "verändern",
+    "gesund",
+    "lecker",
+    "erreichen"
+  ],
+  "narrativa": "El Camino de Lucas\nLucas vive en un departamento pequeño en la ciudad. Él es un joven muy trabajador, pero tiene un problema: no sabe cocinar. Todos los días, Lucas compra comida rápida o come pan con queso. Un día, Lucas mira una fotografía de su abuela. Ella cocinaba una pasta deliciosa. Lucas decide que es momento de cambiar. Él quiere aprender a cocinar comida saludable y rica.\nEl lunes por la mañana, Lucas va al supermercado. Él compra tomates frescos, cebollas, ajo, pasta y un poco de carne. En la cocina, Lucas se siente nervioso. Abre un libro de recetas y empieza a leer. Primero, corta los tomates. Pero Lucas corta los tomates muy grandes. Después, pone el agua en la estufa. El agua está muy caliente y Lucas tiene un poco de miedo.\nCuando la comida está lista, el resultado no es bueno. La pasta está muy suave y la salsa no tiene sal. Lucas está triste. Él piensa: 'Esto es muy difícil. No soy un buen cocinero'. Sin embargo, Lucas recuerda las palabras de su padre: 'Nadie es experto el primer día. La práctica es la clave'.\nEl martes, Lucas intenta cocinar otra vez. Esta vez, él corta los vegetales con mucho cuidado. Usa un reloj para medir el tiempo del agua. Cuando prueba la comida, el sabor es un poco mejor. Él sonríe. No es perfecto, pero es un avance.\nDurante tres semanas, Lucas practica todas las noches. A veces la comida se quema un poco. A veces la cocina está muy sucia. Pero Lucas no se rinde. Él aprende a usar diferentes especias como la pimienta y el orégano. También aprende a organizar su tiempo. Ahora, cocinar no es un trabajo difícil, es un momento de paz.\nFinalmente, llega el domingo. Lucas invita a sus padres a cenar. Él prepara su mejor receta de pasta con salsa roja. Sus padres llegan a las siete de la tarde. La mesa está muy bonita con platos blancos y vasos de cristal. Lucas sirve la comida con mucho orgullo. Su madre prueba la pasta y dice: '¡Lucas, esto es increíble! El sabor es delicioso'. Su padre está muy feliz y pide más.\nLucas comprende que la superación personal no es ganar una competencia. La superación es intentar algo nuevo y ser mejor que ayer. Ahora, Lucas tiene una nueva pasión. Él sabe que con esfuerzo y mucha paciencia, puede lograr cualquier meta. Mañana, Lucas quiere aprender a preparar un pastel de chocolate. Él ya no tiene miedo de cometer errores."
+}

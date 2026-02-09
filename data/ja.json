@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "titulo_historia": "言語分析",
+    "autor": "Usuario",
+    "fecha": "2026-02-09"
+  },
+  "titulo": "言語分析",
+  "conectores_logicos": [
+    {
+      "termino": "でも",
+      "explicacion": "前の文と対照的な考えを導く接続詞。",
+      "ejemplo": "彼はとても働き者な若者ですが、問題があります：料理ができないんです。"
+    },
+    {
+      "termino": "ある日",
+      "explicacion": "物語の流れの始まりを示す時間の接続詞。",
+      "ejemplo": "ある日、ルーカスはおばあちゃんの写真を見ます。"
+    },
+    {
+      "termino": "しかし",
+      "explicacion": "予想に反する反対の考えや異議を導く接続詞。",
+      "ejemplo": "しかし、ルーカスはお父さんの言葉を思い出します。"
+    },
+    {
+      "termino": "ついに",
+      "explicacion": "一連の出来事の最後の出来事を示す結論の接続詞。",
+      "ejemplo": "ついに、日曜日がやってきます。"
+    },
+    {
+      "termino": "また",
+      "explicacion": "補足的な情報を追加する接続詞。",
+      "ejemplo": "また、時間の使い方を学びます。"
+    },
+    {
+      "termino": "今では",
+      "explicacion": "現在の状況の変化を示す時間の接続詞。",
+      "ejemplo": "今では、料理は難しい仕事ではなく、安らぎの時間です。"
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "決める",
+      "explicacion": "何かを考えた後に決断を下すことを表す動詞。",
+      "ejemplo": "ルーカスは、変わる時だと決めます。"
+    },
+    {
+      "termino": "学ぶ",
+      "explicacion": "知識やスキルを身につけることを示す動詞。",
+      "ejemplo": "彼は、コショウやオレガノなどの様々なスパイスの使い方を学びます。"
+    },
+    {
+      "termino": "練習する",
+      "explicacion": "上達するために活動を繰り返すことを示す動詞。",
+      "ejemplo": "三週間の間、ルーカスは毎晩練習します。"
+    },
+    {
+      "termino": "理解する",
+      "explicacion": "何かを深く理解することを表す動詞。",
+      "ejemplo": "ルーカスは、自己成長とは競争に勝つことではないと理解します。"
+    },
+    {
+      "termino": "達成する",
+      "explicacion": "努力して目標や目的を成し遂げることを意味する動詞。",
+      "ejemplo": "彼は、努力とたくさんの忍耐があれば、どんな目標も達成できると知っています。"
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "働き者",
+      "explicacion": "自分の仕事に一生懸命取り組む人を表す形容詞。",
+      "ejemplo": "彼はとても働き者な若者です。"
+    },
+    {
+      "termino": "緊張している",
+      "explicacion": "不安や心配の状態を表す形容詞。",
+      "ejemplo": "キッチンで、ルーカスは緊張していると感じます。"
+    },
+    {
+      "termino": "悲しい",
+      "explicacion": "悲しみや落胆の感情を表す形容詞。",
+      "ejemplo": "ルーカスは悲しくなります。"
+    },
+    {
+      "termino": "美味しい",
+      "explicacion": "とても良い味がするものを表す形容詞。",
+      "ejemplo": "彼女は美味しいパスタを作っていました。"
+    },
+    {
+      "termino": "健康的な",
+      "explicacion": "健康に良いものを指す形容詞。",
+      "ejemplo": "彼は健康的で美味しい料理を学びたいと思っています。"
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "スーパーマーケット",
+      "explicacion": "食料品やその他の商品を売る場所。",
+      "ejemplo": "ルーカスはスーパーマーケットに行きます。"
+    },
+    {
+      "termino": "キッチン",
+      "explicacion": "家の中で食べ物を準備する場所、または料理の技術。",
+      "ejemplo": "キッチンで、ルーカスは緊張していると感じます。"
+    },
+    {
+      "termino": "レシピ",
+      "explicacion": "料理を作るための詳細な手順。",
+      "ejemplo": "レシピ本を開いて、読み始めます。"
+    },
+    {
+      "termino": "スパイス",
+      "explicacion": "食べ物に味をつけるために使われる植物由来の物質。",
+      "ejemplo": "彼は、コショウやオレガノなどの様々なスパイスの使い方を学びます。"
+    },
+    {
+      "termino": "目標",
+      "explicacion": "人が達成しようと決めた目的やゴール。",
+      "ejemplo": "どんな目標も達成できます。"
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "諦めない",
+      "explicacion": "困難があっても粘り強く続け、あきらめないことを意味する表現。",
+      "ejemplo": "でもルーカスは諦めません。"
+    },
+    {
+      "termino": "練習が鍵",
+      "explicacion": "成功のためには繰り返しと訓練が不可欠であることを強調するフレーズ。",
+      "ejemplo": "練習が鍵です。"
+    },
+    {
+      "termino": "昨日の自分より良くなる",
+      "explicacion": "継続的な改善と個人的な進歩を促す表現。",
+      "ejemplo": "成長とは、新しいことに挑戦し、昨日の自分より良くなることです。"
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "個人的な物語を語る",
+      "explicacion": "時間の接続詞や過去形の動詞を使って、登場人物の人生の出来事を順を追って話すこと。",
+      "ejemplo": "この物語は、ルーカスが最初の決心から最終的な成功まで、どうやって料理を学んだかを語っています。"
+    },
+    {
+      "termino": "感情や気持ちを表現する",
+      "explicacion": "緊張、悲しみ、幸せ、誇りなどの内面的な気分の状態を描写すること。",
+      "ejemplo": "ルーカスは最初は緊張し、次に悲しみ、最後に両親が料理を褒めた時には誇りを感じます。"
+    },
+    {
+      "termino": "アドバイスや教訓を与える",
+      "explicacion": "会話や内省を通して人生の教訓や原則を伝えること。",
+      "ejemplo": "『最初から誰もエキスパートじゃない。練習が鍵だ』というフレーズは、学習のためのアドバイスとして役立ちます。"
+    }
+  ],
+  "palabras_clave": [
+    "ルーカス",
+    "料理する",
+    "食べ物",
+    "学ぶ",
+    "練習",
+    "スーパーマーケット",
+    "レシピ",
+    "失敗",
+    "忍耐",
+    "努力",
+    "目標",
+    "パスタ",
+    "ソース",
+    "両親",
+    "夕食",
+    "美味しい",
+    "変わる",
+    "健康的な",
+    "美味しい",
+    "達成する"
+  ],
+  "narrativa": "El Camino de Lucas\nLucas vive en un departamento pequeño en la ciudad. Él es un joven muy trabajador, pero tiene un problema: no sabe cocinar. Todos los días, Lucas compra comida rápida o come pan con queso. Un día, Lucas mira una fotografía de su abuela. Ella cocinaba una pasta deliciosa. Lucas decide que es momento de cambiar. Él quiere aprender a cocinar comida saludable y rica.\nEl lunes por la mañana, Lucas va al supermercado. Él compra tomates frescos, cebollas, ajo, pasta y un poco de carne. En la cocina, Lucas se siente nervioso. Abre un libro de recetas y empieza a leer. Primero, corta los tomates. Pero Lucas corta los tomates muy grandes. Después, pone el agua en la estufa. El agua está muy caliente y Lucas tiene un poco de miedo.\nCuando la comida está lista, el resultado no es bueno. La pasta está muy suave y la salsa no tiene sal. Lucas está triste. Él piensa: 'Esto es muy difícil. No soy un buen cocinero'. Sin embargo, Lucas recuerda las palabras de su padre: 'Nadie es experto el primer día. La práctica es la clave'.\nEl martes, Lucas intenta cocinar otra vez. Esta vez, él corta los vegetales con mucho cuidado. Usa un reloj para medir el tiempo del agua. Cuando prueba la comida, el sabor es un poco mejor. Él sonríe. No es perfecto, pero es un avance.\nDurante tres semanas, Lucas practica todas las noches. A veces la comida se quema un poco. A veces la cocina está muy sucia. Pero Lucas no se rinde. Él aprende a usar diferentes especias como la pimienta y el orégano. También aprende a organizar su tiempo. Ahora, cocinar no es un trabajo difícil, es un momento de paz.\nFinalmente, llega el domingo. Lucas invita a sus padres a cenar. Él prepara su mejor receta de pasta con salsa roja. Sus padres llegan a las siete de la tarde. La mesa está muy bonita con platos blancos y vasos de cristal. Lucas sirve la comida con mucho orgullo. Su madre prueba la pasta y dice: '¡Lucas, esto es increíble! El sabor es delicioso'. Su padre está muy feliz y pide más.\nLucas comprende que la superación personal no es ganar una competencia. La superación es intentar algo nuevo y ser mejor que ayer. Ahora, Lucas tiene una nueva pasión. Él sabe que con esfuerzo y mucha paciencia, puede lograr cualquier meta. Mañana, Lucas quiere aprender a preparar un pastel de chocolate. Él ya no tiene miedo de cometer errores."
+}

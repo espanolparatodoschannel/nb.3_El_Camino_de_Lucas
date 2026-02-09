@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "titulo_historia": "Лингвистический анализ",
+    "autor": "Usuario",
+    "fecha": "2026-02-09"
+  },
+  "titulo": "Лингвистический анализ",
+  "conectores_logicos": [
+    {
+      "termino": "Но",
+      "explicacion": "Союз противопоставления, который вводит идею, противоположную предыдущей.",
+      "ejemplo": "Он очень трудолюбивый молодой человек, но у него есть проблема: он не умеет готовить."
+    },
+    {
+      "termino": "Однажды",
+      "explicacion": "Временной союз, который отмечает начало повествовательной последовательности.",
+      "ejemplo": "Однажды Лукас смотрит на фотографию своей бабушки."
+    },
+    {
+      "termino": "Однако",
+      "explicacion": "Союз противопоставления, который вводит возражение или идею, противоречащую ожиданиям.",
+      "ejemplo": "Однако Лукас вспоминает слова своего отца."
+    },
+    {
+      "termino": "Наконец",
+      "explicacion": "Заключительный союз, который указывает на последнее событие в серии.",
+      "ejemplo": "Наконец, наступает воскресенье."
+    },
+    {
+      "termino": "Также",
+      "explicacion": "Присоединительный союз, который добавляет дополнительную информацию.",
+      "ejemplo": "Также он учится организовывать своё время."
+    },
+    {
+      "termino": "Теперь",
+      "explicacion": "Временной союз, который указывает на изменение ситуации в настоящем.",
+      "ejemplo": "Теперь готовка — это не тяжёлая работа, а момент покоя."
+    }
+  ],
+  "verbos": [
+    {
+      "termino": "решает",
+      "explicacion": "Глагол, выражающий принятие решения после размышлений.",
+      "ejemplo": "Лукас решает, что пришло время меняться."
+    },
+    {
+      "termino": "учится",
+      "explicacion": "Глагол, указывающий на приобретение знаний или навыков.",
+      "ejemplo": "Он учится использовать разные специи, такие как перец и орегано."
+    },
+    {
+      "termino": "тренируется",
+      "explicacion": "Глагол, обозначающий действие повторения деятельности для улучшения.",
+      "ejemplo": "Три недели Лукас тренируется каждую ночь."
+    },
+    {
+      "termino": "понимает",
+      "explicacion": "Глагол, выражающий глубокое понимание чего-либо.",
+      "ejemplo": "Лукас понимает, что самосовершенствование — это не победа в соревновании."
+    },
+    {
+      "termino": "достигать",
+      "explicacion": "Глагол, означающий достижение цели или задачи с помощью усилий.",
+      "ejemplo": "Он знает, что с усилием и большим терпением может достичь любой цели."
+    }
+  ],
+  "adjetivos": [
+    {
+      "termino": "трудолюбивый",
+      "explicacion": "Прилагательное, описывающее человека, который много трудится.",
+      "ejemplo": "Он очень трудолюбивый молодой человек."
+    },
+    {
+      "termino": "нервный",
+      "explicacion": "Прилагательное, выражающее состояние беспокойства или тревоги.",
+      "ejemplo": "На кухне Лукас чувствует себя нервным."
+    },
+    {
+      "termino": "грустный",
+      "explicacion": "Прилагательное, обозначающее чувство печали или уныния.",
+      "ejemplo": "Лукасу грустно."
+    },
+    {
+      "termino": "вкусный",
+      "explicacion": "Прилагательное, описывающее что-либо с очень приятным вкусом.",
+      "ejemplo": "Она готовила вкусную пасту."
+    },
+    {
+      "termino": "здоровый",
+      "explicacion": "Прилагательное, относящееся к чему-либо полезному для здоровья.",
+      "ejemplo": "Он хочет научиться готовить здоровую и вкусную еду."
+    }
+  ],
+  "sustantivos_clave": [
+    {
+      "termino": "супермаркет",
+      "explicacion": "Место, где продаются продукты питания и другие товары.",
+      "ejemplo": "Лукас идёт в супермаркет."
+    },
+    {
+      "termino": "кухня",
+      "explicacion": "Место в доме, предназначенное для приготовления пищи, или искусство готовки.",
+      "ejemplo": "На кухне Лукас чувствует себя нервным."
+    },
+    {
+      "termino": "рецепт",
+      "explicacion": "Подробные инструкции по приготовлению блюда.",
+      "ejemplo": "Он открывает книгу рецептов и начинает читать."
+    },
+    {
+      "termino": "специи",
+      "explicacion": "Вещества растительного происхождения, используемые для приправы пищи.",
+      "ejemplo": "Он учится использовать разные специи, такие как перец и орегано."
+    },
+    {
+      "termino": "цель",
+      "explicacion": "Задача или конечный результат, которого человек стремится достичь.",
+      "ejemplo": "Может достичь любой цели."
+    }
+  ],
+  "expresiones_idiomaticas": [
+    {
+      "termino": "не сдаётся",
+      "explicacion": "Выражение, означающее упорствовать и не сдаваться, несмотря на трудности.",
+      "ejemplo": "Но Лукас не сдаётся."
+    },
+    {
+      "termino": "практика — ключ к успеху",
+      "explicacion": "Фраза, подчёркивающая, что повторение и тренировка необходимы для успеха.",
+      "ejemplo": "Практика — ключ к успеху."
+    },
+    {
+      "termino": "быть лучше, чем вчера",
+      "explicacion": "Выражение, пропагандирующее постоянное улучшение и личный прогресс.",
+      "ejemplo": "Самосовершенствование — это попробовать что-то новое и быть лучше, чем вчера."
+    }
+  ],
+  "funciones_comunicativas": [
+    {
+      "termino": "Рассказать личную историю",
+      "explicacion": "Изложение последовательных событий из жизни персонажа с использованием временных союзов и глаголов в прошедшем времени.",
+      "ejemplo": "История рассказывает, как Лукас учится готовить, от его первоначального решения до конечного успеха."
+    },
+    {
+      "termino": "Выражать эмоции и чувства",
+      "explicacion": "Описание внутренних душевных состояний, таких как нервозность, грусть, счастье или гордость.",
+      "ejemplo": "Лукас чувствует себя нервным, потом грустным, и наконец гордым, когда родители хвалят его еду."
+    },
+    {
+      "termino": "Давать советы или моральные наставления",
+      "explicacion": "Передача жизненного урока или принципа через диалоги или размышления.",
+      "ejemplo": "Фраза 'Никто не становится экспертом в первый же день. Практика — ключ к успеху' служит советом для обучения."
+    }
+  ],
+  "palabras_clave": [
+    "Лукас",
+    "готовить",
+    "еда",
+    "учиться",
+    "практика",
+    "супермаркет",
+    "рецепт",
+    "ошибки",
+    "терпение",
+    "усилие",
+    "цель",
+    "паста",
+    "соус",
+    "родители",
+    "ужин",
+    "вкусный",
+    "меняться",
+    "здоровый",
+    "вкусный",
+    "достигать"
+  ],
+  "narrativa": "El Camino de Lucas\nLucas vive en un departamento pequeño en la ciudad. Él es un joven muy trabajador, pero tiene un problema: no sabe cocinar. Todos los días, Lucas compra comida rápida o come pan con queso. Un día, Lucas mira una fotografía de su abuela. Ella cocinaba una pasta deliciosa. Lucas decide que es momento de cambiar. Él quiere aprender a cocinar comida saludable y rica.\nEl lunes por la mañana, Lucas va al supermercado. Él compra tomates frescos, cebollas, ajo, pasta y un poco de carne. En la cocina, Lucas se siente nervioso. Abre un libro de recetas y empieza a leer. Primero, corta los tomates. Pero Lucas corta los tomates muy grandes. Después, pone el agua en la estufa. El agua está muy caliente y Lucas tiene un poco de miedo.\nCuando la comida está lista, el resultado no es bueno. La pasta está muy suave y la salsa no tiene sal. Lucas está triste. Él piensa: 'Esto es muy difícil. No soy un buen cocinero'. Sin embargo, Lucas recuerda las palabras de su padre: 'Nadie es experto el primer día. La práctica es la clave'.\nEl martes, Lucas intenta cocinar otra vez. Esta vez, él corta los vegetales con mucho cuidado. Usa un reloj para medir el tiempo del agua. Cuando prueba la comida, el sabor es un poco mejor. Él sonríe. No es perfecto, pero es un avance.\nDurante tres semanas, Lucas practica todas las noches. A veces la comida se quema un poco. A veces la cocina está muy sucia. Pero Lucas no se rinde. Él aprende a usar diferentes especias como la pimienta y el orégano. También aprende a organizar su tiempo. Ahora, cocinar no es un trabajo difícil, es un momento de paz.\nFinalmente, llega el domingo. Lucas invita a sus padres a cenar. Él prepara su mejor receta de pasta con salsa roja. Sus padres llegan a las siete de la tarde. La mesa está muy bonita con platos blancos y vasos de cristal. Lucas sirve la comida con mucho orgullo. Su madre prueba la pasta y dice: '¡Lucas, esto es increíble! El sabor es delicioso'. Su padre está muy feliz y pide más.\nLucas comprende que la superación personal no es ganar una competencia. La superación es intentar algo nuevo y ser mejor que ayer. Ahora, Lucas tiene una nueva pasión. Él sabe que con esfuerzo y mucha paciencia, puede lograr cualquier meta. Mañana, Lucas quiere aprender a preparar un pastel de chocolate. Él ya no tiene miedo de cometer errores."
+}
